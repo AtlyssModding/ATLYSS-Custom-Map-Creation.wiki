@@ -19,18 +19,18 @@ Using [**ThunderKit**](https://github.com/PassivePicasso/ThunderKit), we will ac
 Alternately if that doesn't work... Navigate to `\ExportedProject\Packages\manifest.json` and directly add the Thunderkit URL as a dependency: `"com.passivepicasso.thunderkit": "https://github.com/PassivePicasso/ThunderKit.git",`. After saving, refocus the Unity tab and it should automatically install.\
 ![manifest.json](../raw/main/Wiki%20Dump/Importing/03.webp)
 
-Once ThunderKit is installed, it will open up the settings window. Navigate to `Import Configurations` then turn off `Import Addressable Catalog`, and change `Import Project Settings -> Everything.`\
+Once ThunderKit is installed, it will open up the settings window. Navigate to the `Import Configurations` then turn off `Import Addressable Catalog`, and change `Import Project Settings -> Everything.`\
 ![Import Configurations](../raw/main/Wiki%20Dump/Importing/04.webp)
 
 Go to `ThunderKit Settings`, then enter the ATLYSS game path and executable (`ATLYSS.exe`) by using the "Browse" button, using Steam you can get here through right-clicking ATLYSS and using `Manage > Browse Local Files`. While here check both `Generate ThunderKit Assets Project` and `Fix Local Disk Packages`.
 
-Afterwards press "Import"; ThunderKit will try to find and reference the ATLYSS scripts, also restart the project when told to. Once that's done, check if the scripts have been installed by going into the Package Manager and seeing `ATLYSS 0.0.1 Custom`.
+Afterwards press "Import"; ThunderKit will try to find and reference the ATLYSS scripts, also restart the project when told to. Once complete, check if the scripts have been installed by going into the Package Manager and seeing `ATLYSS 0.0.1 Custom`.
 #
 # AssetRipper
-Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will acquire the ATLYSS assets to put into the Unity Project; read [**"How to preview & export game assets"**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) on how to use the program. Once you get it running, go into `File -> Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and click "Save".\
+Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will get the ATLYSS assets to put into the Unity Project; read [**"How to preview & export game assets"**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) on how to use the program. Once you get it running, go into `File -> Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and click "Save".\
 ![Script Export Format](../raw/main/Wiki%20Dump/Importing/05.webp)
 
-During the export you will want to use `Export Unity Project` instead of `Export Primary Content`. Afterwards go to the folder and inside "ExportedProject", rename `Assets -> ATLYSS`, then delete both the `Editor` and `Plugins` folders inside, as we can't do much with them.
+During the export you will want to use `Export Unity Project` instead of `Export Primary Content`. Afterwards go to the folder and inside "ExportedProject", rename `Assets -> ATLYSS`, then delete both the `Editor` and `Plugins` folders inside.
 #
 ## Importing assets into Unity
 This is simple but may take a while. Once done with AssetRipper, go back to the Unity Project and navigate to Assets in the Project tab. Inside File Explorer where you have the assets, navigate back to "ExportedProjects" and drag the ATLYSS folder to the Project tab on Unity. (This may take several minutes depending on hardware)\
