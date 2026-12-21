@@ -1,10 +1,10 @@
 # Table of Contents
-- [**Unity**](#How-to-import-ATLYSS-into-Unity#unity)
-- [**ThunderKit**](#How-to-import-ATLYSS-into-Unity#thunderkit)
-- [**AssetRipper**](#How-to-import-ATLYSS-into-Unity#assetripper)
-- [**Importing assets into Unity**](#How-to-import-ATLYSS-into-Unity#importing-assets-into-unity)
-  - [Testing if scripts work](#How-to-import-ATLYSS-into-Unity#testing-if-scripts-work)
-- [**Asset Bundle Browser**](#How-to-import-ATLYSS-into-Unity#asset-bundle-browser)
+- [**Unity**](#unity)
+- [**ThunderKit**](#thunderkit)
+- [**AssetRipper**](#assetripper)
+- [**Importing assets into Unity**](#importing-assets-into-unity)
+  - [Testing if scripts work](#testing-if-scripts-work)
+- [**Asset Bundle Browser**](#asset-bundle-browser)
 # Unity
 Before starting, you need to acquire **Unity Hub** and **Unity Game Engine**. Preferably Unity [**2022.3.62f2**](https://unity.com/releases/editor/whats-new/2022.3.62f2) as of ATLYSS **12026.a3**.
 
@@ -27,13 +27,13 @@ Go to `ThunderKit Settings`, then enter the ATLYSS game path and executable (`AT
 Afterwards press "Import"; ThunderKit will attempt to find and reference the ATLYSS scripts, also restart the project whenever it tells you to. Once that's done, you can check to see if the scripts have been installed by going into the Package Manager and seeing `ATLYSS 0.0.1 Custom`.
 #
 # AssetRipper
-Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will acquire the ATLYSS assets to put into the Unity Project. Refer to the [**how to preview & export game assets**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) guide on how to use the program, and once you get it running go into `File -> Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and save.\
+Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will acquire the ATLYSS assets to put into the Unity Project. Refer to [**"How to preview & export game assets"**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) on how to use the program, and once you get it running go into `File -> Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and save.\
 ![Script Export Format](../raw/main/Wiki%20Dump/Importing/05.webp)
 
 During the export you will want to use `Export Unity Project` instead of `Export Primary Content`. Afterwards go to the folder and inside "ExportedProject", rename `Assets -> ATLYSS`, then delete both the `Editor` and `Plugins` folders inside, as we can't do much with them.
 #
 ## Importing assets into Unity
-This is simple but will take a while. Once done with AssetRipper, go back to the Unity Project and navigate to Assets in the Project tab. Inside File Explorer where you have thte assets, navigate back to "ExportedProjects" and drag the ATLYSS folder to the Project tab on Unity. (This may take several minutes depending on hardware)\
+This is simple but will take a while. Once done with AssetRipper, go back to the Unity Project and navigate to Assets in the Project tab. Inside File Explorer where you have the assets, navigate back to "ExportedProjects" and drag the ATLYSS folder to the Project tab on Unity. (This may take several minutes depending on hardware)\
 ![Importing folder](../raw/main/Wiki%20Dump/Importing/06.webp)\
 ![Importing progress](../raw/main/Wiki%20Dump/Importing/07.webp)
 ### Testing if scripts work
@@ -44,7 +44,7 @@ Once the ATLYSS folder is inside Unity, open the `Scenes` folder inside of it. G
 Testing to make sure everything works; double click on `01_rootScene.unity` and press the play icon, if you see the main menu then success! (Ignore the black & blocky fire, that's because of the shaders that AssetRipper can't decompile, we can fix it another time)
 #
 ## Asset Bundle Browser
-Asset Bundle Browser (ABB) is required for exporting MapBundles and Scriptable Files. Refer to the [ThunderKit](#thunderkit) section on how to install it:
+Asset Bundle Browser (ABB) is required for exporting MapBundles and Scriptable Files. Refer back to [ThunderKit](#thunderkit) for installation:
 - https://github.com/Unity-Technologies/AssetBundles-Browser.git
 - `"com.unity.assetbundlebrowser": "https://github.com/Unity-Technologies/AssetBundles-Browser.git",`
 
@@ -54,4 +54,4 @@ Once installed we want to keep note of the file formats:
 
 Begin using ABB by pressing on a scene you've created a map for and click on `Inspector` in the right, at the bottom there'll be "Asset Labels". The two boxes are the file name and extension respectively, which should be something like `[MapName].mapbundle` or `[ScriptableName].scriptable` if you're creating those.\
 ![Asset Labels](../raw/main/Wiki%20Dump/Importing/09.webp)\
-Note: AssetBundles will produce random files as leftovers (like `.manifest`), ignore these as they're insignificant and only include `[Map].mapbundle`/`[ScriptableName].scriptable` in your Thunderstore packages.
+Note: AssetBundles will produce random files as leftovers (like `.manifest`), ignore these as they're insignificant and only include `[Map].mapbundle`/`[Scriptable].scriptable` in your Thunderstore packages.
