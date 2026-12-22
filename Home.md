@@ -5,7 +5,7 @@ If you get lost at any point, you can refer to the [**ATLYSS Modding Resources**
 It's worth noting we are not building or creating our own ATLYSS version, these are decompiled scripts of ATLYSS that we are utilising during mapping. Neither AssetRipper or AssetBundles contain C# Scripts inside of them, they're only references.
 ## Available Guides
 - [**How to import ATLYSS into Unity**](How-to-import-ATLYSS-into-Unity)
-- [**How to add Post-Processing**](How-to-add-Post-Processing)
+- [**How to add Post Processing**](How-to-add-Post-Processing)
 - [**What are NetIDs**](What-are-NetIDs)
 
 External guides:
