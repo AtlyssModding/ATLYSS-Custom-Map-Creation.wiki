@@ -20,7 +20,7 @@ For more information, visit Mirror Networking's docs: [**Network Identity**](htt
 ## Using Network Objects
 As an example, we can use the `Portal` component. In Unity these are listed as `_entity_portal`.\
 ![_PORTALS](../raw/main/Wiki%20Dump/NetID/01.webp)\
-In this case, we will use the portal for Sanctum Arena: `_entity_portal (Assets/Scenes/map_pvp_sanctumArena.unity -> spawnPoint)`
+We will be using the portal for Sanctum Arena: `_entity_portal (Assets/Scenes/map_pvp_sanctumArena.unity -> spawnPoint)`
 
 ![Inspector](../raw/main/Wiki%20Dump/NetID/02.webp)\
 In the inspector to the right of Unity, we can see that this `GameObject` is using a `Network Identity` component, a `Portal` component, as well as the `Sphere Collider`. Informing us that the current `GameObject` requires a NetID to function.
@@ -61,7 +61,7 @@ When the object is inside of the scene, you're allowed to do anything you want w
 ## Network Identifier don'ts
 Don't modify the `Network Identity` component in the Inspector, and don't duplicate objects that share the same `Network Identity` data. Mirror already assigns each networked object a unique NetID at runtime, and if two objects with the same identity were to appear in the same scene / during a transition, Mirror's safety checks will disable them.
 
-That's why entering a map that shares the same NetID setup as another map can break the transition. When both versions of the object appear at once, Mirror detects the duplicate NetIDs and prevents them from working. So if "Example Map #1" is using a copy of Sanctum Arena's `MapInstance`, "Example Map #2" can't use a copy of neither "Example Map #1" or Sanctum Arena's `MapInstance`.
+That is why entering a map that shares the same NetID setup as another map can break the transition. When both versions of the object appear at once, Mirror detects the duplicate NetIDs and prevents them from working. So if "Map #1" is using a copy of Sanctum Arena's `MapInstance`, then "Map #2" can't use a copy of neither "Map #1" or Sanctum Arena's `MapInstance`.
 
 Preventing this problem requires you to place a **vanilla network object of another object that isn't a copy of the same object** into your scene. These objects already come with valid `Network Identity` data, including a proper NetID, which MapLoader cannot generate on its own. Repeat this process for every `Portal`, `MapInstance`, or `_Environment` you plan to use. Doing so ensures each one has a unique identity and prevents duplicated NetIDs from appearing in the same scene / during transitions.
 
