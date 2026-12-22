@@ -12,7 +12,7 @@ Inside Unity Hub click on "New Project"; ensure the version is `2022.3.62f2` and
 Once installed and created, open Unity.
 #
 # ThunderKit
-Using [**ThunderKit**](https://github.com/PassivePicasso/ThunderKit), we will acquire the ATLYSS scripts to create maps, without it we're unable to make custom maps. There's two methods for getting ThunderKit; but start by installing [**Git**](https://git-scm.com/install/), then inside Unity Editor navigate to `Window > Package Manager`. Left of where it says `Packages: In Project`, press the plus icon and `Add package from git URL...`, then paste this URL and click "Add": https://github.com/PassivePicasso/ThunderKit.git \
+Using [**ThunderKit**](https://github.com/PassivePicasso/ThunderKit), we will acquire the ATLYSS scripts to create maps, without it we're unable to make custom maps. There is two methods for getting ThunderKit; but start by installing [**Git**](https://git-scm.com/install/), then inside Unity Editor navigate to `Window > Package Manager`. Left of where it says `Packages: In Project`, press the plus icon and `Add package from git URL...`, then paste this URL and click "Add": https://github.com/PassivePicasso/ThunderKit.git \
 ![Package Manager](../raw/main/Wiki%20Dump/Importing/02.webp)
 
 Alternately if that doesn't work... Navigate to `\ExportedProject\Packages\manifest.json` and directly add the Thunderkit URL as a dependency: `"com.passivepicasso.thunderkit": "https://github.com/PassivePicasso/ThunderKit.git",`. After saving, refocus the Unity tab and it should automatically install.\
@@ -26,7 +26,7 @@ Go to `ThunderKit Settings`, then enter the ATLYSS game path and executable (`AT
 Afterwards press "Import"; ThunderKit will try to find and reference the ATLYSS scripts, also restart the project when told to. Once complete, check if the scripts have been installed by going into the Package Manager and seeing `ATLYSS 0.0.1 Custom`.
 #
 # AssetRipper
-Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will get the ATLYSS assets to put into the Unity Project; read ["How to preview & export game assets"](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) on how to use the program. Once you get it running, go into `File > Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and click "Save".\
+Using [**AssetRipper**](https://github.com/AssetRipper/AssetRipper/releases/latest), we will get the ATLYSS assets to put into the Unity Project; read [**"How to preview & export game assets"**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources/wiki/How-to-preview-&-export-game-assets#assetripper) on how to use the program. Once you get it running, go into `File > Settings` and change "Script Export Format" from `Hybrid -> Dll Export Without Renaming`, then check `Save Settings to Disk` and click "Save".\
 ![Script Export Format](../raw/main/Wiki%20Dump/Importing/05.webp)
 
 During the export you will want to use `Export Unity Project` instead of `Export Primary Content`. Afterwards go to the folder and inside "ExportedProject", rename `Assets -> ATLYSS`, then delete both the `Editor` and `Plugins` folders inside.
@@ -44,7 +44,7 @@ Once the ATLYSS folder is inside Unity, open the `Scenes` folder inside of it. G
 Testing to make sure everything works; double click on `01_rootScene.unity` and press the play icon, if you see the main menu then success! (Ignore the black & blocky fire, that's due to the uncompiled shaders by AssetRipper, it can be fixed later)
 #
 ## Asset Bundle Browser
-[**Asset Bundle Browser**](https://github.com/Unity-Technologies/AssetBundles-Browser) (ABB) is required for exporting MapBundles and Scriptable files. Refer back to [ThunderKit](#thunderkit) for installation:\
+Asset Bundle Browser (ABB) is required for exporting MapBundles and Scriptable files. Refer back to [ThunderKit](#thunderkit) for installation:\
 \- https://github.com/Unity-Technologies/AssetBundles-Browser.git \
 \- `"com.unity.assetbundlebrowser": "https://github.com/Unity-Technologies/AssetBundles-Browser.git",`
 
