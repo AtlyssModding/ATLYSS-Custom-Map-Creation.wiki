@@ -1,8 +1,10 @@
-This is a Unity setup guide for ATLYSS, we will be using it for [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/). Though it is applicable for [Prop Placer](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/), [Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/), and any other projects that require using Unity Editor. If you're getting lost at any point you can refer to [**ATLYSS Modding Resources**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources) for any useful tools or additional guides, you could ask for help on Github or Discord if you're having issues, a guide is faulty, or missing!
-- [**Atlyss Custom Emotes**](https://github.com/WolfKann/Atlyss-Custom-Emotes/wiki) by [WolfKann](https://github.com/WolfKann).
-<!-- [**Atlyss Custom Emotes Creation**](https://github.com/AtlyssModding/ATLYSS-Custom-Emotes-Creation/wiki) -->
+This is a Unity setup guide for ATLYSS, we will be using it for [**MapLoader**](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/). Though it is applicable for [Prop Placer](https://thunderstore.io/c/atlyss/p/FireNoobsta/Prop_Placer/), [Emote Wheel](https://thunderstore.io/c/atlyss/p/SnivyXXY/Atlyss_Emote_Wheel/), and any other projects that require using Unity Editor.
 
-It's worth noting we are not building or creating our own ATLYSS version, these are decompiled scripts of ATLYSS that we're utilising during mapping. Neither AssetRipper or AssetBundles contain C# Scripts inside of them, they're only references.
+If you get lost at any point, you can refer to the [**ATLYSS Modding Resources**](https://github.com/AtlyssModding/ATLYSS-Modding-Resources) for any useful tools or additional guides. You can ask for help on GitHub or Discord if you're having issues, a guide is faulty, or missing!
+- [**Atlyss Custom Emotes**](https://github.com/WolfKann/Atlyss-Custom-Emotes/wiki) by [WolfKann](https://github.com/WolfKann).
+<!-- - [**Atlyss Custom Emotes Creation**](https://github.com/AtlyssModding/ATLYSS-Custom-Emotes-Creation/wiki) -->
+
+It's worth noting we are not building or creating our own ATLYSS version, these are decompiled scripts of ATLYSS that we are utilising during mapping. Neither AssetRipper or AssetBundles contain C# Scripts inside of them, they're only references.
 ## Available Guides
 - [**How to import ATLYSS into Unity**](How-to-import-ATLYSS-into-Unity)
 - [**How to add Post-Processing**](How-to-add-Post-Processing)
